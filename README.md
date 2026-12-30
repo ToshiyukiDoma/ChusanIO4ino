@@ -4,6 +4,9 @@ Arduino firmware that makes real CHUNITHM air towers appear as a native SEGA IO4
 for use with [segatools](https://gitea.tendokyu.moe/TeamTofuShop/segatools) (CHUSAN).
 No keyboard mapping is needed for the air sensors.
 
+## AI Disclosure
+Made with Claude with the help of the links provided as credits.
+
 ## Status
 Confirmed working on real hardware. Built with Arduino AVR core 1.8.8.
 
