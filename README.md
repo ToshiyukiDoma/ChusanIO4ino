@@ -1,4 +1,4 @@
-# chuni-air-io4
+# ChusanIO4ino
 
 Arduino firmware that makes real CHUNITHM air towers appear as a native SEGA IO4 board,
 for use with [segatools](https://gitea.tendokyu.moe/TeamTofuShop/segatools) (CHUSAN).
