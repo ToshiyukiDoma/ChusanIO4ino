@@ -1,0 +1,3 @@
+leonardo.build.vid=0x0CA3
+leonardo.build.pid=0x0021
+leonardo.build.usb_manufacturer="SEGA INTERACTIVE"
